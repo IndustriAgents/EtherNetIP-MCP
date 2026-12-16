@@ -1,5 +1,7 @@
 # EtherNet/IP MCP Server
 
+[Quick start](#quick-start-against-the-mock) · [Install](#install) · [Protocol directory](https://github.com/IndustriAgents/IndustriConnect#projects-overview) · [Security](SECURITY.md)
+
 [![CI](https://github.com/IndustriAgents/EtherNetIP-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/IndustriAgents/EtherNetIP-MCP/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-compatible-purple)](https://modelcontextprotocol.io)
@@ -230,3 +232,7 @@ Inspect `get_connection_status` before device work: its `capabilities` describe 
 Controller tag browsing supports bounded pages with `limit`, `prefix` and `cursor`. Follow `meta.next_cursor` with the same scope; pages use a retained metadata snapshot, expire after 60 seconds and do not bound pycomm3 upload allocation.
 
 See [the protocol assessment and prioritized roadmap](docs/protocol-assessment.md) for limits, evidence and remaining work.
+
+## Community resources
+
+[Project standards](https://github.com/IndustriAgents/.github/blob/main/PROJECT_STANDARDS.md) · [Get help](https://github.com/IndustriAgents/.github/blob/main/SUPPORT.md) · [Research and roadmap](https://github.com/IndustriAgents/.github/blob/main/ROADMAP.md)
