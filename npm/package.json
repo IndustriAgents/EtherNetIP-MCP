@@ -1,11 +1,12 @@
 {
-  "name": "industriagents-ethernetip-mcp",
+  "name": "ethernetip-mcp-server",
   "version": "0.3.0",
   "description": "Independent EtherNetIP MCP server; versioned Python wheel launcher (requires uv).",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "ethernetip-mcp": "bin/cli.mjs"
+    "ethernetip-mcp": "bin/cli.mjs",
+    "ethernetip-mcp-server": "bin/cli.mjs"
   },
   "files": [
     "bin/",

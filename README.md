@@ -31,8 +31,9 @@ EtherNetIP-MCP/               # included in IndustriConnect as the EtherNetIP-Pr
 
 ## Install
 
-> **0.3.0 package and tool migration:** Install `industriagents-ethernetip-mcp`
-> from npm (requires uv) or PyPI; the command remains `ethernetip-mcp`.
+> **0.3.0 package and tool migration:** Install `ethernetip-mcp-server`
+> from npm (requires uv) or PyPI (0.3.0 was published as
+> `industriagents-ethernetip-mcp`); the command remains `ethernetip-mcp`.
 > The advertised catalog now contains **8 tools**. Older tool names in
 > the examples below remain compatibility calls. See the
 > [architecture and canonical tool guide](docs/architecture.md)
