@@ -98,7 +98,7 @@ async def test_server_reports_its_own_version() -> None:
     server = EtherNetIPMCPServer(client=client, tool_config=ToolConfig())
     options = server.mcp._mcp_server.create_initialization_options()
     assert options.server_name == "EtherNet/IP MCP Server"
-    assert options.server_version == package_version() == importlib.metadata.version("industriagents-ethernetip-mcp")
+    assert options.server_version == package_version() == importlib.metadata.version("ethernetip-mcp-server")
 
 
 @pytest.mark.parametrize(

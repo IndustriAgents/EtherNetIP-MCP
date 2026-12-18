@@ -22,7 +22,7 @@ logger = logging.getLogger(__name__)
 
 def package_version() -> str:
     try:
-        return version("industriagents-ethernetip-mcp")
+        return version("ethernetip-mcp-server")
     except PackageNotFoundError:  # pragma: no cover - running from a bare source tree
         return "0.0.0+unknown"
 

@@ -1,5 +1,5 @@
 [project]
-name = "industriagents-ethernetip-mcp"
+name = "ethernetip-mcp-server"
 version = "0.3.0"
 description = "MCP server for Allen-Bradley EtherNet/IP controllers with tag tooling."
 readme = "README.md"
@@ -31,6 +31,7 @@ dev = [
 
 [project.scripts]
 ethernetip-mcp = "ethernetip_mcp.cli:main"
+ethernetip-mcp-server = "ethernetip_mcp.cli:main"
 
 [build-system]
 requires = ["hatchling"]
